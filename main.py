@@ -1,9 +1,11 @@
 """One Image: A Friendly Robot Trying to Bake Bread.
 
 Writes the finished 1024x1024 picture to /output/entry.png.
-The picture: a tiny earnest kitchen robot, dusted in flour, proudly
-hoisting a hilariously lopsided sourdough loaf bigger than itself,
-one foot raised in triumph while a mouse applauds.
+The picture: a tiny earnest kitchen robot, dusted in flour with flour
+handprints on its belly, standing on a stack of cookbooks like a podium
+and proudly presenting on a silver tray a hilariously lopsided sourdough
+loaf wearing a gold medal, its scoring slash a crooked grin, while a
+mouse in a checkered scarf bows.
 """
 import os
 import shutil
